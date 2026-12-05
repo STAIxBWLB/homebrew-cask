@@ -1,9 +1,9 @@
 cask "maru-workspace" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.1.37"
-  sha256 arm:   "df482a798a169808d195c18d129e85906bcefe0758f9eb86df068f0210b9d973",
-         intel: "7d0d87604e03438d7a24b23f868961d8f97c7b37d0b30694d371858f6a4f4914"
+  version "1.1.38"
+  sha256 arm:   "44ef3aa194758c94d4f69101fec16f3be790515246805edec4444efd480bf88d",
+         intel: "352d1ab67d1099d635555af033570a815f436be934545a8f361f53ec1a8045e4"
 
   url "https://github.com/STAIxBWLB/maru/releases/download/v#{version}/Maru_#{version}_darwin_#{arch}_dmg.dmg"
   name "Maru"
