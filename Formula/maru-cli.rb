@@ -10,11 +10,11 @@ class MaruCli < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/STAIxBWLB/maru/releases/download/v1.1.39/maru-cli_1.1.39_darwin_aarch64.tar.gz"
-      sha256 "dffb2a7fb749896ab81fddda87b1a3190ede2fab00cc40ed80ef3319102bba3f"
+      url "https://github.com/STAIxBWLB/maru/releases/download/v1.1.40/maru-cli_1.1.40_darwin_aarch64.tar.gz"
+      sha256 "56f8c16625e83c93b3736e171a7c041f57e61060d47765f5d658212b596af8db"
     else
-      url "https://github.com/STAIxBWLB/maru/releases/download/v1.1.39/maru-cli_1.1.39_darwin_x86_64.tar.gz"
-      sha256 "a6f377f961db2ada1bfa9689d18131b646c01accbcd49188242bd7d70e375f4c"
+      url "https://github.com/STAIxBWLB/maru/releases/download/v1.1.40/maru-cli_1.1.40_darwin_x86_64.tar.gz"
+      sha256 "cb85ea619d140ce878fd4301ee85a69cd7647c5b744317e38696df4af1843ce7"
     end
   end
 
